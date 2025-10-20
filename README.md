@@ -1,0 +1,1 @@
+# terraform-aws-aws-iam-policy-document
